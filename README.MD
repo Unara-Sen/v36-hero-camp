@@ -1,0 +1,2 @@
+CSS-arv betyder att element kan ärva egenskaper från elementet de ligger inuti.
+Tex: I min .hero har jag satt color och font family. Texten som ligger inuti .hero får då automatiskt samma färg och typsnitt.
