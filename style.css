@@ -2,3 +2,19 @@
   background-color: #0f3d3e;
   padding: 3rem 1.5rem;
 }
+.hero h1 {
+  color: #c9dd18;
+  font-family: sans-serif;
+}
+.hero .datum {
+  color: #ced116;
+  font-family: sans-serif;
+}
+.hero .plats {
+  color: #ced116;
+  font-family: sans-serif;
+}
+.hero .tagline {
+  color: #ced116;
+  font-family: sans-serif;
+}
